@@ -1,6 +1,10 @@
 # Desarrollo de software
 
-Estoy formándome como desarrollador de software. Me interesan el backend, las APIs y las bases de datos. Trabajo con Java, PHP, TypeScript y SQL en proyectos web y académicos.
+Soy estudiante de **Tecnología en Desarrollo de Sistemas de Información y de Software** en la **Universidad Santiago de Cali**. Me interesan el desarrollo web, el backend, las APIs y las bases de datos.
+
+## Tecnologías
+
+He trabajado con Java, Python, PHP, Laravel, Vue.js, CSS, TypeScript, SQL y PostgreSQL en proyectos web y académicos.
 
 ## Proyectos destacados
 
