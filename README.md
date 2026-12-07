@@ -27,3 +27,9 @@ Sistema de inventario y traspasos entre bodegas en los repositorios de `darkning
 **Colaborador en frontend y backend.** Implementé el panel de inventario y su resumen en la API, y desarrollé el flujo para recibir traspasos y resolver discrepancias.
 
 [Frontend](https://github.com/darkninghtt/logistica-frontend) · [Backend](https://github.com/darkninghtt/logistica-backend) · [Panel en Vue](https://github.com/darkninghtt/logistica-frontend/pull/20) · [Resumen en la API](https://github.com/darkninghtt/logistica-backend/pull/26) · [Recepción de traspasos](https://github.com/darkninghtt/logistica-backend/pull/18)
+
+## Más proyectos
+
+- **[Turnos API](https://github.com/meneses1111/turnos-api)** · API en Java, Spring Boot y PostgreSQL. La prueba de concurrencia comprueba que dos solicitudes para el mismo turno generen una sola reserva. [Prueba en CI](https://github.com/meneses1111/turnos-api/actions/runs/47734301676)
+- **[Pulso Monitor](https://github.com/meneses1111/pulso-monitor)** · Monitor de servicios propios con Python y Vue. El recorrido automatizado registra una caída y cierra el mismo incidente al recuperarse el servicio. [Pruebas en CI](https://github.com/meneses1111/pulso-monitor/actions/runs/47734302270)
+- **[Mesa Clara](https://github.com/meneses1111/mesa-clara)** · Panel de ventas que filtra pedidos, exporta un ranking y concilia importes con PostgreSQL. [Pruebas en CI](https://github.com/meneses1111/mesa-clara/actions/runs/47734301386)
